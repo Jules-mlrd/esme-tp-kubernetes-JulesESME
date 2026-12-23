@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.jpg" alt="Kubernetes lab: deployment, autoscaling, observability and network security" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.webp"><img src=".github/assets/banner-light.webp" alt="Kubernetes lab: deployment, autoscaling, observability and network security" width="100%"></picture>
 </p>
 
 Coursework for the Kubernetes module of the ESME engineering course (November 2025). A small Node.js app is
@@ -7,7 +7,7 @@ containerised, deployed on a cluster with autoscaling and zero-downtime updates,
 alerting, centralised logging and network isolation. The lab also includes **repairing a deliberately broken
 deployment** (`broken-complex-app.yaml` → `k8s/fixed-complex-app.yaml`).
 
-<p align="center"><img src=".github/assets/app.jpg" alt="The deployed app, version 2.0" width="720"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/app-dark.webp"><img src=".github/assets/app-light.webp" alt="The deployed app, version 2.0" width="720"></picture></p>
 
 ## What is deployed
 
